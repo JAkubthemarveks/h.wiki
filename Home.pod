@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Propulsori di Iron Man</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #222;
+            color: #fff;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background: #c00;
+            padding: 10px 0;
+            text-align: center;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #fff;
+        }
+        h2 {
+            color: #f9a800;
+        }
+        h3 {
+            color: #f39c12;
+        }
+        ul {
+            list-style-type: square;
+            margin: 20px 0;
+        }
+        li {
+            margin: 10px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #bbb;
+        }
+        .content {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .link {
+            color: #f9a800;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>I Propulsori di Iron Man</h1>
+    </header>
+    <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/en/6/65/Iron_Man_%28film%29_poster.jpg" alt="Iron Man" />
+        <p>Iron Man, interpretato da Robert Downey Jr., è uno dei personaggi più iconici dell'universo Marvel. Il suo potere non deriva solo dalla sua armatura avanzata, ma anche dalla sua genialità e ingegno. I propulsori sono un elemento fondamentale della sua tecnologia, permettendo il volo e fornendo una spinta straordinaria.</p>
+        
+        <h2>I Propulsori: Tecnologia e Funzionalità</h2>
+        <p>I propulsori di Iron Man sono una combinazione di ingegneria avanzata e tecnologia futuristica. Alcuni aspetti interessanti includono:</p>
+        <ul>
+            <li><strong>Propulsione a Volo Verticale:</strong> I propulsori consentono a Iron Man di decollare e atterrare in spazi ristretti, simili a un elicottero.</li>
+            <li><strong>Stabilità e Controllo:</strong> Grazie a sistemi di intelligenza artificiale, Iron Man può controllare il volo con precisione, evitando ostacoli e manovrando agilmente.</li>
+            <li><strong>Modalità di Volo Adattivo:</strong> I propulsori possono adattarsi a diverse condizioni atmosferiche, garantendo prestazioni ottimali anche in situazioni difficili.</li>
+            <li><strong>Energia Sostenibile:</strong> La tecnologia repulsore di Tony Stark è alimentata da un reattore a fusione, un concetto futuristico che potrebbe un giorno diventare realtà.</li>
+        </ul>
+
+        <h3>Curiosità su Iron Man</h3>
+        <ul>
+            <li><strong>La Genesi del Personaggio:</strong> Iron Man è stato creato da Stan Lee, Larry Lieber, Don Heck e Jack Kirby, facendo il suo debutto nel 1963.</li>
+            <li><strong>Il Costume Originale:</strong> Il primo costume di Iron Man era di un colore dorato e grigio, molto diverso da quello rosso e oro che conosciamo oggi.</li>
+            <li><strong>La Storia del Reattore Arc:</strong> Tony Stark utilizza il reattore Arc per mantenere il suo cuore in funzione, una delle sue invenzioni più famose.</li>
+        </ul>
+
+        <h2>Altri Personaggi degli Avengers</h2>
+        <p>Oltre a Iron Man, l'universo Marvel è popolato da molti altri supereroi. Ecco alcune curiosità su di loro:</p>
+        
+        <h3><a href="https://it.wikipedia.org/wiki/Captain_America" class="link" target="_blank">Captain America</a></h3>
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_%28Marvel_Comics%29.jpg" alt="Captain America" />
+        <p>Captain America, alias Steve Rogers, è il super soldato dell'America, noto per il suo scudo indistruttibile. La sua prima apparizione risale al 1941.</p>
+
+        <h3><a href="https://it.wikipedia.org/wiki/Thor_%28Marvel_Comics%29" class="link" target="_blank">Thor</a></h3>
+        <img src="https://upload.wikimedia.org/wikipedia/en/b/b9/Thor_Odinson.png" alt="Thor" />
+        <p>Thor, il Dio del Tuono, proviene da Asgard ed è noto per il suo potente martello Mjolnir. La sua storia è radicata nella mitologia norrena.</p>
+
+        <h3><a href="https://it.wikipedia.org/wiki/Black_Widow" class="link" target="_blank">Black Widow</a></h3>
+        <img src="https://upload.wikimedia.org/wikipedia/en/6/64/Black_Widow_%28Marvel_Comics%29.jpg" alt="Black Widow" />
+        <p>Natasha Romanoff, conosciuta come Black Widow, è un'agente segreto esperta e una delle combattenti più abili del team.</p>
+
+        <h2>Possibilità Future</h2>
+        <p>Con i progressi nella tecnologia dei materiali, delle batterie e della propulsione, la realizzazione di propulsori come quelli di Iron Man potrebbe non essere così lontana. Alcuni dei passi chiave verso questa realtà includono:</p>
+        <ul>
+            <li><strong>Sistemi di Propulsione Avanzati:</strong> Sviluppare motori più potenti e compatti.</li>
+            <li><strong>Fonti di Energia Sostenibile:</strong> Utilizzare batterie avanzate o fonti di energia rinnovabile per alimentare i propulsori.</li>
+            <li><strong>Controllo e Stabilità:</strong> Creare sistemi di intelligenza artificiale per il controllo del volo e la stabilità.</li>
+            <li><strong>Collaborazione Interdisciplinare:</strong> Lavorare insieme a scienziati, ingegneri e designer per superare le sfide tecniche.</li>
+        </ul>
+        <p>In conclusione, mentre i propulsori di Iron Man possono sembrare un sogno, il futuro potrebbe riservarci sorprese incredibili. La combinazione di innovazione, passione e tecnologia potrebbe portare a realizzare ciò che oggi consideriamo impossibile.</p>
+    </div>
+    <footer>
+        <p>&copy; 2024 - I Propulsori di Iron Man</p>
+    </footer>
+</body>
+</html>
